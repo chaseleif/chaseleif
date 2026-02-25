@@ -1,3 +1,10 @@
 ### Hallo da
 
-![My stats](https://github-readme-stats.vercel.app/api/?username=chaseleif\&hide=contribs\&show_icons=true\&title_color=2E7D32\&icon_color=79ff97\&text_color=2E7D32\&bg_color=151515)
+<pre>
+        __                           __          _     ___ 
+       [  |                         [  |        (_)  .' ..]
+ .---.  | |--.   ,--.   .--.  .---.  | | .---.  __  _| |_  
+/ /'`\] | .-. | `'_\ : ( (`\]/ /__\\ | |/ /__\\[  |'-| |-' 
+| \__.  | | | | // | |, `'.'.| \__., | || \__., | |  | |   
+'.___.'[___]|__]\'-;__/[\__) )'.__.'[___]'.__.'[___][___]  
+</pre>
