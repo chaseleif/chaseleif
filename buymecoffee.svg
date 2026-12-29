@@ -9,7 +9,7 @@
     <path d="M19 14c-2-2 2-3 0-5M27 14c-2-2 2-3 0-5"/>
   </g>
 
-  <text x="64" y="27" fill="#009a00"
+  <text x="55" y="27" fill="#009a00"
         font-family="monospace" font-size="16" font-weight="bold">
     buy me a coffee
   </text>
