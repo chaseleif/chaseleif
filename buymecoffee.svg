@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="32">
+  <rect width="160" height="32" rx="6" fill="#000000"/>
+  <text x="80" y="21" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="14"
+        font-weight="bold" fill="#009a00">buy me a coffee</text>
+</svg>
