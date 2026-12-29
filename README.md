@@ -9,4 +9,6 @@
 '.___.'[___]|__]\'-;__/[\__) )'.__.'[___]'.__.'[___][___]  
 </pre>
 
-<a href="https://www.buymeacoffee.com/chaseleif"><img src="./buymecoffee.svg" alt="buy me a coffee"></a>
+<a href="https://www.buymeacoffee.com/chaseleif" target="_blank" rel="noopener noreferrer">
+  <img src="./buymecoffee.svg" alt="Buy me a coffee" height="42">
+</a>
